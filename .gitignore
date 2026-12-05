@@ -221,3 +221,41 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment files and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Local health records, uploads, exports, and database files
+data/
+documents/
+health_data/
+uploads/
+user_uploads/
+*.pdf
+*-export*.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.database
+*.dump
+*.bak
+*.backup
+
+# Local logs and temporary files
+logs/
+*.tmp
+*.temp
+*.swp
+*~
+Thumbs.db
+.DS_Store
