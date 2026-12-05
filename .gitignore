@@ -239,7 +239,7 @@ health_data/
 uploads/
 user_uploads/
 *.pdf
-*-export*.json
+*export*.json
 *.db
 *.db-*
 *.sqlite
